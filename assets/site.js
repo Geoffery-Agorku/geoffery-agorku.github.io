@@ -1,4 +1,15 @@
 (() => {
+  // Light / Dark theme toggle
+  const themeBtn = document.getElementById("theme-toggle");
+  if (themeBtn) {
+    themeBtn.addEventListener("click", () => {
+      const current = document.documentElement.getAttribute("data-theme") === "dark" ? "dark" : "light";
+      const next = current === "dark" ? "light" : "dark";
+      document.documentElement.setAttribute("data-theme", next);
+      localStorage.setItem("ga-theme", next);
+    });
+  }
+
   // Mobile navigation toggle
   const toggle = document.querySelector(".nav-toggle");
   const nav = document.getElementById("site-nav");
@@ -18,9 +29,8 @@
     });
   }
 
-  // Filterable grids and lists (Projects & Publications)
-  const filterBars = document.querySelectorAll("[data-filter-root]");
-  filterBars.forEach((root) => {
+  // Interactive filtering on Projects & Publications
+  document.querySelectorAll("[data-filter-root]").forEach((root) => {
     const buttons = root.querySelectorAll(".filter-btn");
     const items = root.querySelectorAll("[data-category]");
     const countEl = root.querySelector(".filter-count");
@@ -42,7 +52,7 @@
 
       if (countEl) {
         const noun = countEl.getAttribute("data-noun") || "items";
-        countEl.textContent = `Showing ${visible} ${noun}`;
+        countEl.textContent = `${visible} ${noun}`;
       }
     };
 
@@ -61,7 +71,7 @@
     applyFilter("all");
   });
 
-  // One-click copy citation with subtle toast notification
+  // One-click copy citation
   const toast = document.getElementById("toast");
   let toastTimer = null;
   const showToast = (msg) => {
@@ -71,7 +81,7 @@
     clearTimeout(toastTimer);
     toastTimer = setTimeout(() => {
       toast.hidden = true;
-    }, 2400);
+    }, 2200);
   };
 
   document.querySelectorAll(".copy-btn").forEach((btn) => {
@@ -80,14 +90,14 @@
       if (!text) return;
       try {
         await navigator.clipboard.writeText(text);
-        const original = btn.textContent;
+        const orig = btn.textContent;
         btn.textContent = "Copied";
         showToast("Citation copied to clipboard.");
         setTimeout(() => {
-          btn.textContent = original;
-        }, 1600);
+          btn.textContent = orig;
+        }, 1500);
       } catch (_err) {
-        showToast("Copy unavailable in this browser. Select the text manually.");
+        showToast("Copy unavailable in this browser.");
       }
     });
   });

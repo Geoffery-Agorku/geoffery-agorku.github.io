@@ -4,19 +4,30 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>About | Geoffery Eyram Agorku</title>
-  <meta name="description" content="Background, education, experience, and technical stack of Geoffery Eyram Agorku, Ph.D. Candidate at the University of Arkansas (expected May 2027).">
+  <meta name="description" content="Background, applied experience, May 2027 Ph.D. candidacy, and technical stack of Geoffery Eyram Agorku.">
   <meta name="author" content="Geoffery Eyram Agorku">
   <link rel="canonical" href="https://geoffery-agorku.github.io/about.html">
   <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
   <meta property="og:type" content="website">
   <meta property="og:title" content="About | Geoffery Eyram Agorku">
-  <meta property="og:description" content="Background, education, experience, and technical stack of Geoffery Eyram Agorku, Ph.D. Candidate at the University of Arkansas (expected May 2027).">
+  <meta property="og:description" content="Background, applied experience, May 2027 Ph.D. candidacy, and technical stack of Geoffery Eyram Agorku.">
   <meta property="og:url" content="https://geoffery-agorku.github.io/about.html">
   <meta property="og:image" content="https://geoffery-agorku.github.io/assets/images/og-card.jpg">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="About | Geoffery Eyram Agorku">
-  <meta name="twitter:description" content="Background, education, experience, and technical stack of Geoffery Eyram Agorku, Ph.D. Candidate at the University of Arkansas (expected May 2027).">
+  <meta name="twitter:description" content="Background, applied experience, May 2027 Ph.D. candidacy, and technical stack of Geoffery Eyram Agorku.">
   <meta name="twitter:image" content="https://geoffery-agorku.github.io/assets/images/og-card.jpg">
+  <script>
+    (() => {
+      const saved = localStorage.getItem("ga-theme");
+      if (saved === "dark" || saved === "light") {
+        document.documentElement.setAttribute("data-theme", saved);
+      }
+    })();
+  </script>
   <link rel="stylesheet" href="styles.css">
   <script defer src="assets/site.js"></script>
 </head><body>
@@ -25,89 +36,113 @@
     <div class="container nav-wrap">
       <a class="brand" href="index.html">
         <span class="brand-mark" aria-hidden="true">GA</span>
-        <span class="brand-text">
-          <strong>Geoffery Eyram Agorku</strong>
-          <small>ML &amp; Geospatial Data Science</small>
-        </span>
+        <span class="brand-name">Geoffery Eyram Agorku</span>
       </a>
-      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Toggle navigation menu">
-        <span>Menu</span>
-      </button>
-      <nav class="site-nav" id="site-nav" aria-label="Primary">
+      <div class="nav-right">
+        <nav class="site-nav" id="site-nav" aria-label="Primary">
           <a href="index.html">Home</a>
           <a href="projects.html">Projects</a>
           <a href="publications.html">Publications</a>
           <a href="about.html" aria-current="page">About</a>
-          <a href="presentations.html">Presentations</a>
+          <a href="presentations.html">Talks</a>
           <a href="honors.html">Honors</a>
-          <a class="nav-cta" href="mailto:gagorku@uark.edu">Contact</a>
-      </nav>
+          <a class="nav-cta" href="mailto:gagorku@uark.edu">Get in touch</a>
+        </nav>
+        <button class="theme-toggle" type="button" id="theme-toggle" aria-label="Toggle color theme" title="Toggle light or dark mode">
+          <svg class="ico ico-moon" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M13.2 9.6A5.6 5.6 0 0 1 6.4 2.8a5.6 5.6 0 1 0 6.8 6.8Z" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/></svg><svg class="ico ico-sun" viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="8" cy="8" r="2.8" stroke="currentColor" stroke-width="1.45"/><path d="M8 1.8V3.1M8 12.9V14.2M1.8 8H3.1M12.9 8H14.2M3.6 3.6L4.5 4.5M11.5 11.5L12.4 12.4M12.4 3.6L11.5 4.5M4.5 11.5L3.6 12.4" stroke="currentColor" stroke-width="1.45" stroke-linecap="round"/></svg>
+        </button>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Toggle navigation menu">
+          Menu
+        </button>
+      </div>
     </div>
   </header>
   <main id="main">
-    <section class="page-hero">
+    <section class="page-head">
       <div class="container">
         <p class="eyebrow">About</p>
-        <h1>Bridging statistical rigor, deep learning perception, and operational decision systems</h1>
-        <p class="page-lede">Ph.D. Candidate in Civil Engineering at the University of Arkansas (expected May 2027), Doctoral Academy Fellow, and Technical Lead for MARVIS.</p>
+        <h1>Statistical rigor, computer vision, and operational systems</h1>
+        <p>Ph.D. Candidate at the University of Arkansas (expected May 2027), Doctoral Academy Fellow, and Technical Lead for MARVIS.</p>
       </div>
     </section>
 
     <section class="section">
-      <div class="container about-split">
-        <div>
-          <h2>Profile</h2>
-          <p>I am a Ph.D. Candidate at the University of Arkansas (passed Ph.D. candidacy in December 2026, graduating May 2027) and a Graduate Research Assistant in the Freight Data Lab advised by Dr. Sarah Hernandez. Over the past four years, my work has focused on building machine learning, computer vision, probabilistic forecasting, and geospatial analytics pipelines that hold up under real-world sensor noise, rare-event skew, and geographic domain shift.</p>
-          <p>Alongside my doctoral research, I am completing a Graduate Certificate in Entrepreneurship at the Sam M. Walton College of Business as a Hodges Graduate Entrepreneurial Fellow. Leading technical architecture and customer discovery for MARVIS (48+ stakeholder interviews, active pilot evaluation with the U.S. Army Engineer Research and Development Center, and acceptance into National NSF I-Corps Winter Cohort #3) has trained me to connect model accuracy, latency, and uncertainty directly to measurable operational ROI.</p>
-          <p>I am currently interviewing for full-time <strong>Data Scientist</strong>, <strong>Applied Scientist</strong>, <strong>Machine Learning Engineer (Computer Vision / Multimodal)</strong>, and <strong>Geospatial AI</strong> roles starting May 2027, and I am open to relocating anywhere in the United States.</p>
-          <div class="button-row" style="margin-top: 1.4rem;">
-            <a class="button" href="assets/documents/Geoffery_Eyram_Agorku_CV.pdf" target="_blank" rel="noopener">Download CV (PDF)</a>
-            <a class="button outline" href="projects.html">View Case Studies</a>
-            <a class="button outline" href="mailto:gagorku@uark.edu">Email Me</a>
+      <div class="container about-grid">
+        <div class="prose">
+          <p>I am a Ph.D. Candidate in Civil Engineering at the University of Arkansas (passed Ph.D. candidacy in December 2026, graduating May 2027) and a Graduate Research Assistant in the Freight Data Lab advised by Dr. Sarah Hernandez. Over the past four years, I have focused on machine learning, computer vision, probabilistic forecasting, and geospatial analytics built to hold up under noisy real-world telemetry, rare-event skew, and geographic domain shift.</p>
+          <p>Alongside my doctoral research, I am completing a Graduate Certificate in Entrepreneurship at the Sam M. Walton College of Business as a Hodges Graduate Entrepreneurial Fellow. Leading technical architecture and customer discovery for MARVIS (48+ stakeholder interviews, active pilot evaluation with the U.S. Army Engineer Research and Development Center, and acceptance into National NSF I-Corps Winter Cohort #3) has shaped how I connect model accuracy, latency, and uncertainty directly to operational ROI.</p>
+          <p>I am interviewing for full-time <strong>Data Scientist</strong>, <strong>Applied Scientist</strong>, <strong>Machine Learning Engineer (Computer Vision / Multimodal)</strong>, and <strong>Geospatial AI</strong> roles starting May 2027, and I am open to relocating across the United States.</p>
+          <div class="action-row" style="margin-top: 1.6rem;">
+            <a class="btn btn-primary" href="assets/documents/Geoffery_Eyram_Agorku_CV.pdf" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M8 2.5V10M8 10L5 7M8 10L11 7M3 12.5H13" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg> Download CV (PDF)</a>
+            <a class="btn btn-secondary" href="projects.html">Explore Case Studies</a>
           </div>
         </div>
-        <aside class="about-portrait">
+        <aside class="sidebar-card">
           <img src="assets/images/geoffery-portrait.jpg" alt="Portrait of Geoffery Eyram Agorku" width="760" height="806">
-          <ul class="about-facts">
+          <ul class="fact-list">
             <li><span>Location</span><strong>Fayetteville, AR (Open to Relocate)</strong></li>
             <li><span>Graduation</span><strong>May 2027 (Ph.D. Candidate)</strong></li>
-            <li><span>Core Languages</span><strong>Python, SQL, MATLAB</strong></li>
-            <li><span>ML / CV Stack</span><strong>PyTorch, scikit-learn, ONNX</strong></li>
-            <li><span>Spatial Stack</span><strong>PostGIS, GeoPandas, ArcGIS Pro</strong></li>
+            <li><span>Languages</span><strong>Python, SQL, MATLAB</strong></li>
+            <li><span>ML / Vision</span><strong>PyTorch, scikit-learn, ONNX</strong></li>
+            <li><span>Geospatial</span><strong>PostGIS, GeoPandas, ArcGIS Pro</strong></li>
             <li><span>Peer Review</span><strong>25+ Journal &amp; Conf. Reviews</strong></li>
           </ul>
         </aside>
       </div>
     </section>
 
-    <section class="section alt">
+    <section class="section tinted">
       <div class="container">
-        <div class="section-header">
+        <div class="section-head">
           <div>
             <p class="eyebrow">Experience</p>
             <h2>Applied research &amp; engineering roles</h2>
           </div>
         </div>
-        <div class="timeline">
-          <article class="timeline-item">
-            <h3>Data Scientist &amp; Applied ML Researcher (Graduate Research Assistant)</h3>
-            <p class="meta">Freight Data Lab, University of Arkansas &middot; Fayetteville, AR &middot; Jan 2023 - Present</p>
-            <p>Lead end-to-end computer vision, spatiotemporal ETA forecasting, rare-event count modeling, and multimodal probe/simulation analytics funded by NSF, USACE ERDC, FHWA, and Arkansas DOT. Delivered an interactive 2,303-scenario Bridge Closure Impact Analysis Tool, published three first-author journal articles, and mentored 5+ graduate and undergraduate researchers.</p>
+        <div class="editorial-list">
+          <article class="editorial-row">
+            <div class="row-meta">
+              <strong>Jan 2023 - Present</strong>
+              <span>Fayetteville, AR</span>
+            </div>
+            <div class="row-content">
+              <h3>Data Scientist &amp; Applied ML Researcher (Graduate Research Assistant)</h3>
+              <p><em>Freight Data Lab, University of Arkansas (NSF, USACE ERDC, FHWA, ARDOT)</em></p>
+              <p>Lead end-to-end computer vision, spatiotemporal ETA forecasting, rare-event count modeling, and probe/simulation analytics. Delivered an interactive 2,303-scenario Bridge Closure Impact Analysis Tool, published three first-author journal articles, and mentored 5+ graduate and undergraduate researchers.</p>
+            </div>
           </article>
-          <article class="timeline-item">
-            <h3>Technical Lead &amp; First-Named Co-Inventor, MARVIS</h3>
-            <p class="meta">University of Arkansas / National NSF I-Corps &middot; Fayetteville, AR &middot; Jan 2024 - Present</p>
-            <p>Direct modular Python, PostgreSQL/PostGIS, and PyTorch system architecture transitioning satellite, camera, and AIS research prototypes into a unified platform undergoing pilot evaluation with USACE ERDC. First-named co-inventor on U.S. Provisional Patent Application No. 64/096,170 (filed June 2026) and accepted into National NSF I-Corps Winter Cohort #3.</p>
+          <article class="editorial-row">
+            <div class="row-meta">
+              <strong>Jan 2024 - Present</strong>
+              <span>Fayetteville, AR</span>
+            </div>
+            <div class="row-content">
+              <h3>Technical Lead &amp; First-Named Co-Inventor, MARVIS</h3>
+              <p><em>University of Arkansas / National NSF I-Corps</em></p>
+              <p>Direct modular Python, PostgreSQL/PostGIS, and PyTorch architecture moving satellite, camera, and AIS prototypes into an integrated platform undergoing pilot evaluation with USACE ERDC. First-named co-inventor on U.S. Provisional Patent Application No. 64/096,170 (filed June 2026) and accepted into National NSF I-Corps Winter Cohort #3.</p>
+            </div>
           </article>
-          <article class="timeline-item">
-            <h3>Geospatial Data Science &amp; Computer Vision Intern (NSF INTERN)</h3>
-            <p class="meta">U.S. Army Engineer Research and Development Center (ERDC), USACE &middot; Vicksburg, MS &middot; Aug 2024 - Dec 2024</p>
-            <p>Audited and reconciled 735,200+ miles of U.S. highway, rail, and waterway networks with ERDC and Oak Ridge National Laboratory researchers, automated topology QA/QC scripts, built computer vision barge-classification datasets and models, co-authored federal report ERDC TR-26-1, and built an executive link-failure scenario dashboard. Named 2025-2026 College of Engineering Graduate Student Intern of the Year.</p>
+          <article class="editorial-row">
+            <div class="row-meta">
+              <strong>Aug 2024 - Dec 2024</strong>
+              <span>Vicksburg, MS</span>
+            </div>
+            <div class="row-content">
+              <h3>Geospatial Data Science &amp; Computer Vision Intern (NSF INTERN)</h3>
+              <p><em>U.S. Army Engineer Research and Development Center (ERDC), USACE</em></p>
+              <p>Audited and reconciled 735,200+ miles of U.S. highway, rail, and waterway networks with ERDC and Oak Ridge National Laboratory researchers, automated topology QA/QC scripts, built barge-classification computer vision models, co-authored federal report ERDC TR-26-1, and built an executive link-failure scenario dashboard. Named 2025-2026 Intern of the Year.</p>
+            </div>
           </article>
-          <article class="timeline-item">
-            <h3>Civil Engineer in Training (Engineering Analytics &amp; QA Automation)</h3>
-            <p class="meta">Ghana Highway Authority &middot; Ho, Ghana &middot; Oct 2021 - Nov 2022</p>
-            <p>Developed custom automation scripts for geotechnical compaction, grading, and soil-testing quality control, replacing manual spreadsheets across 30+ miles of roadway infrastructure.</p>
+          <article class="editorial-row">
+            <div class="row-meta">
+              <strong>Oct 2021 - Nov 2022</strong>
+              <span>Ho, Ghana</span>
+            </div>
+            <div class="row-content">
+              <h3>Civil Engineer in Training (Engineering Analytics &amp; QA Automation)</h3>
+              <p><em>Ghana Highway Authority</em></p>
+              <p>Built custom automation scripts for geotechnical compaction, grading, and soil-testing quality control, replacing manual spreadsheets across 30+ miles of roadway infrastructure.</p>
+            </div>
           </article>
         </div>
       </div>
@@ -115,85 +150,108 @@
 
     <section class="section">
       <div class="container">
-        <div class="section-header">
+        <div class="section-head">
           <div>
             <p class="eyebrow">Education</p>
             <h2>Academic training &amp; quantitative coursework</h2>
           </div>
         </div>
-        <div class="timeline">
-          <article class="timeline-item">
-            <h3>Ph.D. Candidate, Civil Engineering (Data Science, Computer Vision &amp; Transportation Systems)</h3>
-            <p class="meta">University of Arkansas &middot; Aug 2024 - Expected May 2027 &middot; GPA: 3.85/4.00</p>
-            <p>Advisor: Dr. Sarah Hernandez. Doctoral Academy Fellow ($48,000 merit award). Passed Ph.D. Candidacy Exam (Dec 2026). Graduate coursework includes Machine Learning (CSCE 5063), Optimization Theory (INEG 5613), Intro to Databases (INEG 5833), GIS Analysis &amp; Modeling (GEOS 5653), Transportation Safety, and Travel Demand Modeling.</p>
+        <div class="editorial-list">
+          <article class="editorial-row">
+            <div class="row-meta">
+              <strong>Expected May 2027</strong>
+              <span>GPA: 3.85 / 4.00</span>
+            </div>
+            <div class="row-content">
+              <h3>Ph.D. Candidate, Civil Engineering (Data Science, Computer Vision &amp; Transportation Systems)</h3>
+              <p><em>University of Arkansas</em> &middot; Advisor: Dr. Sarah Hernandez &middot; Doctoral Academy Fellow ($48,000) &middot; Passed Candidacy Dec 2026.</p>
+              <p>Coursework: Machine Learning (CSCE 5063), Optimization Theory (INEG 5613), Intro to Databases (INEG 5833), GIS Analysis &amp; Modeling (GEOS 5653), Transportation Safety, and Travel Demand Modeling.</p>
+            </div>
           </article>
-          <article class="timeline-item">
-            <h3>Graduate Certificate in Entrepreneurship</h3>
-            <p class="meta">Sam M. Walton College of Business, University of Arkansas &middot; Expected May 2027</p>
-            <p>Hodges Graduate Entrepreneurial Fellow ($10,000). Training in financial modeling, market sizing, customer discovery, and executive pitching.</p>
+          <article class="editorial-row">
+            <div class="row-meta">
+              <strong>Expected May 2027</strong>
+              <span>Walton College</span>
+            </div>
+            <div class="row-content">
+              <h3>Graduate Certificate in Entrepreneurship</h3>
+              <p><em>Sam M. Walton College of Business, University of Arkansas</em> &middot; Hodges Graduate Entrepreneurial Fellow ($10,000).</p>
+              <p>Financial modeling, market sizing, customer discovery, and executive pitching.</p>
+            </div>
           </article>
-          <article class="timeline-item">
-            <h3>M.S., Civil Engineering (Transportation Analytics)</h3>
-            <p class="meta">University of Arkansas &middot; Jan 2023 - Aug 2024 &middot; GPA: 3.89/4.00</p>
-            <p>Civil Engineering Master's Student of the Year (2024). Thesis: <em>Real-Time Barge Detection Using Traffic Cameras and Deep Learning</em>.</p>
+          <article class="editorial-row">
+            <div class="row-meta">
+              <strong>Aug 2024</strong>
+              <span>GPA: 3.89 / 4.00</span>
+            </div>
+            <div class="row-content">
+              <h3>M.S., Civil Engineering (Transportation Analytics)</h3>
+              <p><em>University of Arkansas</em> &middot; Civil Engineering Master's Student of the Year (2024). Thesis: <em>Real-Time Barge Detection Using Traffic Cameras and Deep Learning</em>.</p>
+            </div>
           </article>
-          <article class="timeline-item">
-            <h3>B.S., Civil Engineering</h3>
-            <p class="meta">Kwame Nkrumah University of Science and Technology (KNUST), Ghana &middot; Aug 2017 - Nov 2021</p>
-            <p>First Class Honors (CWA: 76.6/100). Excellent Student Award (2021).</p>
+          <article class="editorial-row">
+            <div class="row-meta">
+              <strong>Nov 2021</strong>
+              <span>First Class Honors</span>
+            </div>
+            <div class="row-content">
+              <h3>B.S., Civil Engineering</h3>
+              <p><em>Kwame Nkrumah University of Science and Technology (KNUST), Ghana</em> &middot; CWA: 76.6/100 &middot; Excellent Student Award (2021).</p>
+            </div>
           </article>
         </div>
       </div>
     </section>
 
-    <section class="section alt">
+    <section class="section tinted">
       <div class="container">
-        <div class="section-header">
+        <div class="section-head">
           <div>
             <p class="eyebrow">Technical Stack</p>
-            <h2>Tools, frameworks &amp; methodologies</h2>
+            <h2>Tools, models, and engineering workflows</h2>
           </div>
         </div>
-        <div class="grid grid-2">
-          <article class="card">
+        <div class="cap-grid">
+          <div class="cap-item">
+            <span class="cap-num">CV &amp; DL</span>
             <h3>Computer Vision &amp; Deep Learning</h3>
-            <p>PyTorch, Detection Transformers (LW-DETR XLarge, RF-DETR Base), YOLOv11-OBB, YOLOv5, Sequence Models (GRU, LSTM), OpenCV, ONNX, Oriented Bounding Boxes, Asymmetric Ensemble Box Fusion, Transfer Learning &amp; Fine-Tuning, CVAT Human-in-the-Loop Label Auditing.</p>
-          </article>
-          <article class="card">
-            <h3>Statistics, Forecasting &amp; Validation</h3>
-            <p>HistGradientBoosting, CatBoost, AdaBoost, Random Forest, Poisson GLMs, SVR, ElasticNet, Split Conformalized Quantile Regression (split-CQR), Stratified Cross-Validation, RFECV, Repeated Subsample Learning Curves, Controlled Ablations, Sensor-Dropout Stress Tests, Safety Bias Calibration.</p>
-          </article>
-          <article class="card">
+            <p>PyTorch, Detection Transformers (LW-DETR XLarge, RF-DETR Base), YOLOv11-OBB, YOLOv5, GRU/LSTM sequence models, OpenCV, ONNX, oriented bounding boxes, asymmetric ensemble box fusion, and CVAT human-in-the-loop auditing.</p>
+          </div>
+          <div class="cap-item">
+            <span class="cap-num">STATS</span>
+            <h3>Forecasting, Statistics &amp; Evaluation</h3>
+            <p>HistGradientBoosting, CatBoost, AdaBoost, Random Forest, Poisson GLMs, SVR, ElasticNet, split-CQR uncertainty calibration, stratified cross-validation, RFECV, repeated learning curves, controlled ablations, and safety bias calibration.</p>
+          </div>
+          <div class="cap-item">
+            <span class="cap-num">GEO</span>
             <h3>Geospatial AI &amp; Mobility Networks</h3>
-            <p>PostgreSQL / PostGIS, pgRouting, GeoPandas, Shapely, GDAL / Rasterio, MovingPandas, ArcGIS Pro, ArcPy, QGIS, Origin-Destination (OD) &amp; Traffic Analysis Zone (TAZ) Flow Modeling, Third-Party Probe Data (StreetLight, Geotab, AIS), Four-Step Travel Demand Modeling, Dijkstra Routing.</p>
-          </article>
-          <article class="card">
-            <h3>Data Engineering &amp; Executive Communication</h3>
-            <p>Python (pandas, NumPy, SciPy, scikit-learn, Parquet, Streamlit), Advanced SQL, Automated ETL &amp; Topology QA/QC Pipelines, API Ingestion, Git, Linux / HPC Batch Workflows, Managed GPU Training (Project Hafnia), Tableau, Power BI, Matplotlib, Seaborn, LaTeX.</p>
-          </article>
+            <p>PostgreSQL/PostGIS, pgRouting, GeoPandas, Shapely, GDAL/Rasterio, MovingPandas, ArcGIS Pro, ArcPy, QGIS, Origin-Destination &amp; TAZ modeling, StreetLight/Geotab probe data, AIS telemetry, four-step travel demand simulation, and Dijkstra routing.</p>
+          </div>
+          <div class="cap-item">
+            <span class="cap-num">ENG</span>
+            <h3>Data Pipelines &amp; Executive Storytelling</h3>
+            <p>Python (pandas, NumPy, SciPy, scikit-learn, Parquet, Streamlit), Advanced SQL, automated ETL and topology QA/QC scripts, API ingestion, Git, Linux/HPC batch workflows, managed GPU training, Tableau, Power BI, Matplotlib, Seaborn, and LaTeX.</p>
+          </div>
         </div>
       </div>
     </section>
   </main>
   <footer class="site-footer">
-    <div class="container footer-grid">
-      <div class="footer-brand">
-        <p class="footer-eyebrow">Geoffery Eyram Agorku</p>
-        <h2>Applied Machine Learning, Computer Vision &amp; Geospatial AI</h2>
-        <p>Ph.D. Candidate at the University of Arkansas (expected May 2027). Building validated perception, forecasting, and spatial decision systems for real-world mobility and infrastructure.</p>
+    <div class="container footer-inner">
+      <div class="footer-left">
+        <strong>Geoffery Eyram Agorku</strong>
+        <p>Ph.D. Candidate, University of Arkansas (Expected May 2027) &middot; Fayetteville, AR &middot; Open to U.S. relocation</p>
       </div>
-      <div class="footer-meta">
-        <p class="footer-label">Links &amp; Profiles</p>
+      <div class="footer-right">
         <div class="footer-links">
           <a href="mailto:gagorku@uark.edu">Email</a>
           <a href="https://www.linkedin.com/in/geoffery-agorku-247503151/" target="_blank" rel="noopener">LinkedIn</a>
           <a href="https://github.com/Geoffery-Agorku" target="_blank" rel="noopener">GitHub</a>
-          <a href="https://scholar.google.com/citations?user=anp9YWgAAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a>
+          <a href="https://scholar.google.com/citations?user=anp9YWgAAAAJ&amp;hl=en" target="_blank" rel="noopener">Scholar</a>
           <a href="https://orcid.org/0009-0000-7716-0334" target="_blank" rel="noopener">ORCID</a>
-          <a href="assets/documents/Geoffery_Eyram_Agorku_CV.pdf" target="_blank" rel="noopener">CV (PDF)</a>
+          <a href="assets/documents/Geoffery_Eyram_Agorku_CV.pdf" target="_blank" rel="noopener">CV</a>
         </div>
-        <p class="footer-note">Fayetteville, AR | Open to relocation for full-time roles starting May 2027.</p>
-        <p class="footer-copy">&copy; 2026 Geoffery Eyram Agorku.</p>
+        <span class="footer-copy">&copy; 2026 Geoffery Eyram Agorku</span>
       </div>
     </div>
   </footer>

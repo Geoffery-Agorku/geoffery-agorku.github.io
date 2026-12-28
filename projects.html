@@ -8,6 +8,9 @@
   <meta name="author" content="Geoffery Eyram Agorku">
   <link rel="canonical" href="https://geoffery-agorku.github.io/projects.html">
   <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Projects | Geoffery Eyram Agorku">
   <meta property="og:description" content="Applied machine learning, computer vision, probabilistic forecasting, geospatial analytics, and decision-support projects by Geoffery Eyram Agorku.">
@@ -17,6 +20,14 @@
   <meta name="twitter:title" content="Projects | Geoffery Eyram Agorku">
   <meta name="twitter:description" content="Applied machine learning, computer vision, probabilistic forecasting, geospatial analytics, and decision-support projects by Geoffery Eyram Agorku.">
   <meta name="twitter:image" content="https://geoffery-agorku.github.io/assets/images/og-card.jpg">
+  <script>
+    (() => {
+      const saved = localStorage.getItem("ga-theme");
+      if (saved === "dark" || saved === "light") {
+        document.documentElement.setAttribute("data-theme", saved);
+      }
+    })();
+  </script>
   <link rel="stylesheet" href="styles.css">
   <script defer src="assets/site.js"></script>
 </head><body>
@@ -25,213 +36,227 @@
     <div class="container nav-wrap">
       <a class="brand" href="index.html">
         <span class="brand-mark" aria-hidden="true">GA</span>
-        <span class="brand-text">
-          <strong>Geoffery Eyram Agorku</strong>
-          <small>ML &amp; Geospatial Data Science</small>
-        </span>
+        <span class="brand-name">Geoffery Eyram Agorku</span>
       </a>
-      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Toggle navigation menu">
-        <span>Menu</span>
-      </button>
-      <nav class="site-nav" id="site-nav" aria-label="Primary">
+      <div class="nav-right">
+        <nav class="site-nav" id="site-nav" aria-label="Primary">
           <a href="index.html">Home</a>
           <a href="projects.html" aria-current="page">Projects</a>
           <a href="publications.html">Publications</a>
           <a href="about.html">About</a>
-          <a href="presentations.html">Presentations</a>
+          <a href="presentations.html">Talks</a>
           <a href="honors.html">Honors</a>
-          <a class="nav-cta" href="mailto:gagorku@uark.edu">Contact</a>
-      </nav>
+          <a class="nav-cta" href="mailto:gagorku@uark.edu">Get in touch</a>
+        </nav>
+        <button class="theme-toggle" type="button" id="theme-toggle" aria-label="Toggle color theme" title="Toggle light or dark mode">
+          <svg class="ico ico-moon" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M13.2 9.6A5.6 5.6 0 0 1 6.4 2.8a5.6 5.6 0 1 0 6.8 6.8Z" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/></svg><svg class="ico ico-sun" viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="8" cy="8" r="2.8" stroke="currentColor" stroke-width="1.45"/><path d="M8 1.8V3.1M8 12.9V14.2M1.8 8H3.1M12.9 8H14.2M3.6 3.6L4.5 4.5M11.5 11.5L12.4 12.4M12.4 3.6L11.5 4.5M4.5 11.5L3.6 12.4" stroke="currentColor" stroke-width="1.45" stroke-linecap="round"/></svg>
+        </button>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Toggle navigation menu">
+          Menu
+        </button>
+      </div>
     </div>
   </header>
   <main id="main">
-    <section class="page-hero">
+    <section class="page-head">
       <div class="container">
-        <p class="eyebrow">Portfolio &amp; Systems</p>
-        <h1>Applied ML systems, vision benchmarks, and spatial decision tools</h1>
-        <p class="page-lede">Filter by technical focus below. Each entry states its exact evidence status so hiring teams can clearly distinguish peer-reviewed studies, competition benchmarks, delivered agency tools, and active pilots.</p>
+        <p class="eyebrow">Projects &amp; Systems</p>
+        <h1>Applied ML systems, vision benchmarks, and spatial tools</h1>
+        <p>Every project is tagged by its current stage to keep clear boundaries between peer-reviewed publications, competition benchmarks, delivered agency tools, and active pilots.</p>
       </div>
     </section>
 
     <section class="section">
       <div class="container" data-filter-root>
-        <div class="legend-strip" aria-label="Project status legend">
-          <strong>Status key:</strong>
-          <span class="legend-item"><span class="badge badge-peer">Peer-Reviewed</span> Published journal article</span>
-          <span class="legend-item"><span class="badge badge-tool">Delivered / Federal</span> Agency tool or technical report</span>
-          <span class="legend-item"><span class="badge badge-pilot">Pilot / Patent</span> Active pilot evaluation</span>
-          <span class="legend-item"><span class="badge badge-bench">Benchmark</span> Competitive ML benchmark</span>
-          <span class="legend-item"><span class="badge badge-active">Active</span> Ongoing research</span>
-        </div>
-
         <div class="filter-bar">
-          <div class="filter-group" role="group" aria-label="Filter projects by category">
-            <button class="filter-btn active" type="button" data-filter="all" aria-pressed="true">All Projects</button>
+          <div class="filter-group" role="group" aria-label="Filter projects by focus area">
+            <button class="filter-btn active" type="button" data-filter="all" aria-pressed="true">All</button>
             <button class="filter-btn" type="button" data-filter="vision" aria-pressed="false">Computer Vision</button>
             <button class="filter-btn" type="button" data-filter="forecasting" aria-pressed="false">Forecasting &amp; Stats</button>
             <button class="filter-btn" type="button" data-filter="geospatial" aria-pressed="false">Geospatial &amp; Networks</button>
             <button class="filter-btn" type="button" data-filter="systems" aria-pressed="false">Tools &amp; Pilots</button>
           </div>
-          <span class="filter-count" data-noun="projects">Showing 9 projects</span>
+          <span class="filter-count" data-noun="projects">9 projects</span>
         </div>
 
-        <div class="grid grid-2">
-          <article class="card" data-category="vision systems">
-            <div class="card-top">
-              <span class="badge badge-bench">Benchmark Paper</span>
-              <span class="card-year">2026</span>
-            </div>
-            <h3>DRAFE &amp; VisionOps-Trainer: Cross-City Traffic Detection Transformers</h3>
-            <p>Co-developed an asymmetric heterogeneous ensemble pairing two independently fine-tuned LW-DETR XLarge detectors with RF-DETR Base across 10 fine-grained road-user classes with severe long-tail skew (84.5% Car/Person; under 400 rare trailer and heavy-vehicle instances) under managed GPU and 2 GB artifact limits.</p>
-            <ul>
-              <li>Built a proposal-assisted curation pipeline unifying five traffic datasets (MIO-TCD, UA-DETRAC, Roboflow) from 1,683 seed images to 6,049 images and 203,619 human-verified CVAT annotations with automated IoU &ge; 0.90 duplicate audits.</li>
-              <li>Ran controlled ablations rejecting a 4th detector that degraded dev mAP (0.4074 to 0.4068) and isolating small-object failure modes (AP_S = 0.0571 vs. AP_L = 0.5460).</li>
-            </ul>
-            <div class="metric-line"><strong>Outcome:</strong> 0.4022 mAP across 14,868 hidden cross-city test scenes (6th of 25 teams; +15.9% relative gain; +0.0261 AP75 over strongest standalone detector).</div>
-            <div class="card-footer">
-              <div class="tag-row"><span class="tag">PyTorch</span><span class="tag">LW-DETR</span><span class="tag">RF-DETR</span><span class="tag">CVAT</span></div>
-              <div class="button-row">
-                <a class="button sm outline" href="https://doi.org/10.48550/arXiv.2608.16632" target="_blank" rel="noopener">arXiv Paper</a>
-                <a class="button sm outline" href="https://github.com/Geoffery-Agorku/VisionOps-Trainer" target="_blank" rel="noopener">GitHub Repo</a>
+        <div class="case-grid">
+          <article class="case-card" data-category="vision systems">
+            <div class="case-body">
+              <div class="meta-row">
+                <span class="pill pill-neutral">Benchmark Paper</span>
+                <span class="year-tag">2026</span>
+              </div>
+              <h3>DRAFE &amp; VisionOps-Trainer: Cross-City Traffic Detection</h3>
+              <p>Co-developed an asymmetric heterogeneous detection-transformer ensemble (two LW-DETR XLarge + RF-DETR Base) across 10 fine-grained road-user classes with heavy long-tail skew (84.5% Car/Person; under 400 rare trailer/heavy-vehicle labels) inside Project Hafnia's managed GPU environment.</p>
+              <ul>
+                <li>Unified five public datasets from 1,683 seed images to 6,049 images and 203,619 human-verified CVAT labels with automated IoU &ge; 0.90 duplicate audits.</li>
+                <li>Controlled dev-split ablations rejected a 4th detector (0.4074 to 0.4068 dev mAP) and isolated small-object bottlenecks (AP_S = 0.0571 vs. AP_L = 0.5460).</li>
+              </ul>
+              <div class="stat-note"><strong>0.4022 mAP</strong> across 14,868 hidden scenes (6th of 25 teams; +15.9% relative gain; +0.0261 AP75 over strongest standalone model).</div>
+              <div class="case-foot">
+                <div class="stack-tags"><span>PyTorch</span><span>LW-DETR</span><span>RF-DETR</span><span>CVAT</span></div>
+                <div class="link-group">
+                  <a class="text-link" href="https://doi.org/10.48550/arXiv.2608.16632" target="_blank" rel="noopener">arXiv <svg class="ico" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4.5 11.5L11.5 4.5M11.5 4.5H6M11.5 4.5V10" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+                  <a class="text-link" href="https://github.com/Geoffery-Agorku/VisionOps-Trainer" target="_blank" rel="noopener">GitHub <svg class="ico" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4.5 11.5L11.5 4.5M11.5 4.5H6M11.5 4.5V10" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+                </div>
               </div>
             </div>
           </article>
 
-          <article class="card" data-category="vision geospatial systems">
-            <div class="card-top">
-              <span class="badge badge-pilot">Research-to-Pilot &middot; Patent Pending</span>
-              <span class="card-year">2024 - Present</span>
-            </div>
-            <h3>MARVIS: Maritime Vision and Intelligence System</h3>
-            <p>Serving as Technical Lead and First-Named Co-Inventor on an integrated Python, PostgreSQL/PostGIS, and PyTorch platform unifying satellite imagery, traffic cameras, and AIS trajectory analytics into an operational decision-support system for inland waterways.</p>
-            <ul>
-              <li>Advancing multi-source perception and forecasting prototypes into an active pilot evaluation with the U.S. Army Engineer Research and Development Center (ERDC).</li>
-              <li>Conducted 48+ stakeholder discovery interviews with commercial operators and public agencies; accepted into National NSF I-Corps Winter Cohort #3 (starting Feb 2027).</li>
-            </ul>
-            <div class="metric-line"><strong>IP &amp; Validation:</strong> First-named co-inventor on U.S. Provisional Patent Application No. 64/096,170 (filed June 22, 2026); co-author on NSF Translation to Practice (TTP-T) proposal.</div>
-            <div class="card-footer">
-              <div class="tag-row"><span class="tag">System Architecture</span><span class="tag">PostGIS</span><span class="tag">PyTorch</span><span class="tag">NSF I-Corps</span></div>
-            </div>
-          </article>
-
-          <article class="card" data-category="vision geospatial">
-            <div class="card-top">
-              <span class="badge badge-peer">Peer-Reviewed &middot; TRR 2026</span>
-              <span class="card-year">2025 - 2026</span>
-            </div>
-            <h3>Satellite-AIS Vessel Characterization with YOLOv11-OBB</h3>
-            <p>Engineered a reproducible PyTorch 2.3.1, GDAL/Rasterio, and PostGIS multimodal fusion pipeline spanning 5,973 sq mi of 3-m PlanetScope satellite imagery (4,550 manually labeled instances) with an automated AIS-guided tile-selection API to skip empty scenes.</p>
-            <ul>
-              <li>Georeferenced oriented bounding boxes into spatial polygons for deterministic spatiotemporal matching with AIS telemetry and uncooperative dark-vessel detection.</li>
-              <li>Evaluated zero-shot geographic transferability on 30 unseen Atchafalaya River scenes (narrow, vegetated channels) to quantify domain-shift degradation honestly.</li>
-            </ul>
-            <div class="metric-line"><strong>Outcome:</strong> 95.8% vessel F1, 91.6% cover F1, 99.4% status F1, 98.1% heading accuracy, 15 ms/image (66 FPS) on an 8 GB GPU, 100% linkage (279/279), and 2-6% F1 transfer drop.</div>
-            <div class="card-footer">
-              <div class="tag-row"><span class="tag">YOLOv11-OBB</span><span class="tag">GDAL / Rasterio</span><span class="tag">Zero-Shot Transfer</span></div>
-              <a class="button sm outline" href="https://doi.org/10.1177/03611981261487426" target="_blank" rel="noopener">View DOI</a>
-            </div>
-          </article>
-
-          <article class="card" data-category="forecasting">
-            <div class="card-top">
-              <span class="badge badge-active">Active Dissertation</span>
-              <span class="card-year">2025 - Present</span>
-            </div>
-            <h3>Probabilistic ETA Forecasting &amp; Sensor-Dropout Stress Testing</h3>
-            <p>Built end-to-end Python and SQL remaining-travel-time (ETA) forecasting pipelines across 543 audited Lower Mississippi River trips (364 vessels; 8,211 evaluation points) fusing 1-minute kinematic AIS streams with NOAA weather and USGS/USACE river-gauge databases.</p>
-            <ul>
-              <li>Benchmarked PyTorch GRU/LSTM sequence models against HistGradientBoosting, GBDT, SVR, and count GLMs under strict leakage-free temporal splits.</li>
-              <li>Implemented split conformalized quantile regression (split-CQR) intervals and controlled ping-dropout stress tests so operators can assess downside risk under degraded telemetry.</li>
-            </ul>
-            <div class="metric-line"><strong>Focus:</strong> Calibrated uncertainty intervals, robustness under missing sensor pings, and multi-source hydrographic feature engineering.</div>
-            <div class="card-footer">
-              <div class="tag-row"><span class="tag">PyTorch GRU/LSTM</span><span class="tag">HistGradientBoosting</span><span class="tag">split-CQR</span><span class="tag">SQL</span></div>
-            </div>
-          </article>
-
-          <article class="card" data-category="forecasting geospatial">
-            <div class="card-top">
-              <span class="badge badge-peer">Peer-Reviewed &middot; TRIP 2026</span>
-              <span class="card-year">2025 - 2026</span>
-            </div>
-            <h3>Rare-Event Tow-Size Inference &amp; Stop-Event Clustering</h3>
-            <p>Audited noisy self-reported vessel status records and built a grid-calibrated density-based spatial clustering algorithm (90% accuracy; 1.0 kn / 60 min / 300 m) to segment trips, identify stops, and infer barge tow counts purely from kinematic trajectories.</p>
-            <ul>
-              <li>Designed custom stratified cross-validation separating rare singleton tail classes (5-39 barges) from held-out scoring to prevent optimistic bias.</li>
-              <li>Evaluated six regression families across 39 kinematic features via RFECV and ran 30-repeat subsample learning curves to quantify upper-tail underprediction risk.</li>
-            </ul>
-            <div class="metric-line"><strong>Outcome:</strong> Pruned inputs to 12 features for Poisson GLM (1.920 MAE) and 1 feature for SVR (1.922 MAE), documenting sample-size stability before operational rollout.</div>
-            <div class="card-footer">
-              <div class="tag-row"><span class="tag">Poisson GLM</span><span class="tag">RFECV</span><span class="tag">Spatial Clustering</span><span class="tag">Learning Curves</span></div>
-              <a class="button sm outline" href="https://doi.org/10.1016/j.trip.2026.102178" target="_blank" rel="noopener">View DOI</a>
-            </div>
-          </article>
-
-          <article class="card" data-category="geospatial forecasting systems">
-            <div class="card-top">
-              <span class="badge badge-tool">Delivered Tool &middot; ARDOT / FHWA</span>
-              <span class="card-year">2024 - 2026</span>
-            </div>
-            <h3>Bridge Closure Impact Analysis Tool (TRC2303)</h3>
-            <p>Paired empirical before-during-after mobility probe data (StreetLight and Geotab origin-destination flows from the 2021 I-40 Hernando de Soto Bridge failure) with 2,303 single- and multi-site closure scenarios in the 90,100-mile Arkansas Statewide Travel Demand Model (ARSTDM) and FHWA crash/safety cost formulas.</p>
-            <ul>
-              <li>Investigated a counterintuitive modeling anomaly where partial-closure bottleneck costs ($2.38M/day) exceeded full-closure detour estimates ($199K/day), documenting underlying formula assumptions for agency leadership.</li>
-              <li>Delivered an interactive Python-backed web decision tool quantifying roadway and waterway closure costs across four Mississippi River bridges.</li>
-            </ul>
-            <div class="metric-line"><strong>Outcome:</strong> Automated economic impact estimates up to $2.38M/day roadway and $1.47M/day across four waterway crossings (+8% volume and cost growth from 2021 to 2024).</div>
-            <div class="card-footer">
-              <div class="tag-row"><span class="tag">StreetLight / Geotab</span><span class="tag">Travel Demand</span><span class="tag">Streamlit</span><span class="tag">ROI Modeling</span></div>
-              <a class="button sm outline" href="https://rosap.ntl.bts.gov/view/dot/90534" target="_blank" rel="noopener">DOT Report</a>
-            </div>
-          </article>
-
-          <article class="card" data-category="geospatial systems">
-            <div class="card-top">
-              <span class="badge badge-tool">Federal Report &middot; ERDC TR-26-1</span>
-              <span class="card-year">2024 - 2026</span>
-            </div>
-            <h3>National Multimodal Freight Corridor Analytics (USACE ERDC &amp; ORNL)</h3>
-            <p>Reconciled fragmented U.S. highway (490k mi), rail (169k mi), and waterway (79.2k mi) network graphs totaling 735,200+ miles during a five-month NSF INTERN fellowship at USACE ERDC alongside Oak Ridge National Laboratory researchers.</p>
-            <ul>
-              <li>Wrote automated Python and ArcGIS Pro QA/QC scripts assigning unique IDs, fixing topology breaks, removing null geometries, and validating link lengths across 23,000+ waterway links and 94,000+ rail links.</li>
-              <li>Executed Dijkstra shortest-path routing and built an interactive link-failure scenario dashboard for executive briefings.</li>
-            </ul>
-            <div class="metric-line"><strong>Outcome:</strong> Proved 80% of national freight tonnage concentrates on 20% of system miles (and 80% of agricultural tonnage on 2% of waterway miles); named 2025-2026 College of Engineering Intern of the Year.</div>
-            <div class="card-footer">
-              <div class="tag-row"><span class="tag">ArcGIS Pro</span><span class="tag">Dijkstra Routing</span><span class="tag">Data QA/QC</span><span class="tag">Dashboards</span></div>
-            </div>
-          </article>
-
-          <article class="card" data-category="vision">
-            <div class="card-top">
-              <span class="badge badge-peer">Peer-Reviewed &middot; TRR 2025</span>
-              <span class="badge badge-bench">Track 5 Benchmark</span>
-            </div>
-            <h3>Real-Time Traffic-Camera Barge Detection &amp; Multi-Weather Safety Vision</h3>
-            <p>Built a 96%-accurate real-time traffic-camera barge detection prototype fused with 1-minute AIS trajectories to automate ground-truth labeling for behavioral ML models (<em>TRR</em>, 2025), and first-authored a 5-model YOLOv5 ensemble for 7 fine-grained motorcycle helmet-violation classes across 100 night, foggy, and daytime 1080p traffic videos (AI City Challenge Track 5).</p>
-            <div class="metric-line"><strong>Outcome:</strong> 96% barge camera detection accuracy (0.932 F1 presence / 0.886 F1 count downstream) and 0.5267 mAP (11th on public leaderboard) after full CVAT label auditing.</div>
-            <div class="card-footer">
-              <div class="tag-row"><span class="tag">YOLOv5</span><span class="tag">OpenCV</span><span class="tag">Traffic Safety</span><span class="tag">Label Auditing</span></div>
-              <div class="button-row">
-                <a class="button sm outline" href="https://doi.org/10.1177/03611981241263574" target="_blank" rel="noopener">TRR DOI</a>
-                <a class="button sm outline" href="https://doi.org/10.48550/arXiv.2304.09246" target="_blank" rel="noopener">Track 5 arXiv</a>
+          <article class="case-card" data-category="vision geospatial systems">
+            <div class="case-body">
+              <div class="meta-row">
+                <span class="pill pill-warm">Research-to-Pilot &middot; Patent Pending</span>
+                <span class="year-tag">2024 - Present</span>
+              </div>
+              <h3>MARVIS: Maritime Vision and Intelligence System</h3>
+              <p>Technical Lead and First-Named Co-Inventor leading modular Python, PostgreSQL/PostGIS, and PyTorch architecture that integrates satellite imagery, traffic cameras, and AIS forecasting into one monitoring platform.</p>
+              <ul>
+                <li>Currently undergoing pilot evaluation with the U.S. Army Engineer Research and Development Center (ERDC).</li>
+                <li>Conducted 48+ commercial and agency discovery interviews; accepted into National NSF I-Corps Winter Cohort #3 (starting Feb 2027).</li>
+              </ul>
+              <div class="stat-note"><strong>U.S. Provisional Patent App. No. 64/096,170</strong> (filed June 22, 2026) and co-author on an NSF Translation to Practice (TTP-T) grant proposal.</div>
+              <div class="case-foot">
+                <div class="stack-tags"><span>System Architecture</span><span>PostGIS</span><span>PyTorch</span><span>NSF I-Corps</span></div>
               </div>
             </div>
           </article>
 
-          <article class="card" data-category="forecasting geospatial">
-            <div class="card-top">
-              <span class="badge badge-active">Active Collaboration &middot; USACE ERDC</span>
-              <span class="card-year">Nov 2026 - Present</span>
+          <article class="case-card" data-category="vision geospatial">
+            <div class="case-body">
+              <div class="meta-row">
+                <span class="pill pill-teal">Peer-Reviewed &middot; TRR 2026</span>
+                <span class="year-tag">2025 - 2026</span>
+              </div>
+              <h3>Satellite-AIS Vessel Characterization (YOLOv11-OBB)</h3>
+              <p>Built a reproducible PyTorch 2.3.1, GDAL/Rasterio, and PostGIS multimodal fusion pipeline over 5,973 sq mi of 3-m PlanetScope imagery (4,550 manually labeled instances) with an AIS-guided tile-selection API to skip empty scenes.</p>
+              <ul>
+                <li>Georeferenced oriented detections to spatial polygons for deterministic AIS matching and dark-vessel anomaly detection.</li>
+                <li>Verified zero-shot domain transfer on 30 unseen narrow, vegetated Atchafalaya River scenes (2-6% F1 drop, 100% linkage).</li>
+              </ul>
+              <div class="stat-note"><strong>95.8% vessel F1</strong>, 99.4% status F1, 98.1% heading accuracy, 15 ms/image (66 FPS) on an 8 GB GPU, and 100% linkage (279/279 detections).</div>
+              <div class="case-foot">
+                <div class="stack-tags"><span>YOLOv11-OBB</span><span>GDAL</span><span>PostGIS</span></div>
+                <div class="link-group">
+                  <a class="text-link" href="https://doi.org/10.1177/03611981261487426" target="_blank" rel="noopener">View DOI <svg class="ico" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4.5 11.5L11.5 4.5M11.5 4.5H6M11.5 4.5V10" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+                </div>
+              </div>
             </div>
-            <h3>Live Outage Queue &amp; Economic Impact Modeling (MV Ron Hunter)</h3>
-            <p>Collaborating with Dr. Marin Kress (USACE ERDC) and Dr. Sarah Hernandez to analyze the November 5, 2026 MV Ron Hunter grounding and channel closure near River Mile 600 on the Lower Mississippi River.</p>
-            <ul>
-              <li>Quantifying real-time vessel queue formation, arrival-delay distributions, and corridor economic losses using live AIS trajectories paired with Rosedale river-gauge observations.</li>
-              <li>Complemented by ongoing statistical safety calibration work correcting reporting bias in crash-reported roadway seat belt records (TRB 2027 manuscript under review).</li>
-            </ul>
-            <div class="card-footer">
-              <div class="tag-row"><span class="tag">Queueing Analytics</span><span class="tag">AIS Telemetry</span><span class="tag">Safety Calibration</span></div>
+          </article>
+
+          <article class="case-card" data-category="forecasting">
+            <div class="case-body">
+              <div class="meta-row">
+                <span class="pill pill-neutral">Active Dissertation</span>
+                <span class="year-tag">2025 - Present</span>
+              </div>
+              <h3>Probabilistic ETA Forecasting &amp; Sensor-Dropout Tests</h3>
+              <p>Engineered Python and SQL remaining-travel-time forecasting pipelines across 543 audited Lower Mississippi River trips (364 vessels; 8,211 evaluation points) fusing 1-minute AIS trajectories with NOAA weather and river-gauge databases.</p>
+              <ul>
+                <li>Benchmarked PyTorch GRU/LSTM sequence models against HistGradientBoosting, GBDT, SVR, and count GLMs under leakage-free temporal splits.</li>
+                <li>Added split conformalized quantile regression (split-CQR) intervals and controlled ping-dropout stress tests to evaluate readiness under degraded streams.</li>
+              </ul>
+              <div class="stat-note"><strong>Calibrated risk bounds</strong> allowing operators to weigh arrival uncertainty alongside point forecasts under missing telemetry.</div>
+              <div class="case-foot">
+                <div class="stack-tags"><span>GRU / LSTM</span><span>HistGBDT</span><span>split-CQR</span><span>SQL</span></div>
+              </div>
+            </div>
+          </article>
+
+          <article class="case-card" data-category="forecasting geospatial">
+            <div class="case-body">
+              <div class="meta-row">
+                <span class="pill pill-teal">Peer-Reviewed &middot; TRIP 2026</span>
+                <span class="year-tag">2025 - 2026</span>
+              </div>
+              <h3>Rare-Event Tow-Size Inference &amp; Stop Clustering</h3>
+              <p>Replaced error-prone self-reported vessel status metadata with a grid-calibrated density-based stop detector (90% accuracy; 1.0 kn / 60 min / 300 m) and modeled barge tow counts purely from kinematic trajectory features.</p>
+              <ul>
+                <li>Built custom stratified cross-validation separating rare singleton tail classes (5-39 barges) from held-out scoring.</li>
+                <li>Evaluated six regression families across 39 kinematic features via RFECV and ran 30-repeat learning curves to surface upper-tail underprediction risk.</li>
+              </ul>
+              <div class="stat-note"><strong>Pruned to 12 features</strong> for Poisson GLM (1.920 MAE) and 1 feature for SVR (1.922 MAE), documenting sample-size stability before rollout.</div>
+              <div class="case-foot">
+                <div class="stack-tags"><span>Poisson GLM</span><span>RFECV</span><span>Clustering</span></div>
+                <div class="link-group">
+                  <a class="text-link" href="https://doi.org/10.1016/j.trip.2026.102178" target="_blank" rel="noopener">View DOI <svg class="ico" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4.5 11.5L11.5 4.5M11.5 4.5H6M11.5 4.5V10" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="case-card" data-category="geospatial forecasting systems">
+            <div class="case-body">
+              <div class="meta-row">
+                <span class="pill pill-neutral">Delivered Tool &middot; ARDOT / FHWA</span>
+                <span class="year-tag">2024 - 2026</span>
+              </div>
+              <h3>Bridge Closure Impact Analysis Tool (TRC2303)</h3>
+              <p>Paired empirical before-during-after StreetLight and Geotab mobility probe data (2021 I-40 bridge failure) with 2,303 single- and multi-site closure scenarios in the 90,100-mile Arkansas Statewide Travel Demand Model and FHWA crash-cost formulas.</p>
+              <ul>
+                <li>Diagnosed a modeling anomaly where partial-closure bottleneck costs ($2.38M/day) exceeded full-closure detours ($199K/day) and documented formula assumptions transparently.</li>
+                <li>Delivered an interactive Python web tool covering roadway and waterway impacts across four Mississippi River bridges.</li>
+              </ul>
+              <div class="stat-note"><strong>Quantified impacts up to $2.38M/day</strong> roadway and $1.47M/day across four waterway crossings (+8% volume and cost growth from 2021 to 2024).</div>
+              <div class="case-foot">
+                <div class="stack-tags"><span>StreetLight / Geotab</span><span>Simulation</span><span>Streamlit</span></div>
+                <div class="link-group">
+                  <a class="text-link" href="https://rosap.ntl.bts.gov/view/dot/90534" target="_blank" rel="noopener">DOT Report <svg class="ico" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4.5 11.5L11.5 4.5M11.5 4.5H6M11.5 4.5V10" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="case-card" data-category="geospatial systems">
+            <div class="case-body">
+              <div class="meta-row">
+                <span class="pill pill-neutral">Federal Report &middot; ERDC TR-26-1</span>
+                <span class="year-tag">2024 - 2026</span>
+              </div>
+              <h3>National Multimodal Freight Corridors (USACE ERDC &amp; ORNL)</h3>
+              <p>Integrated fragmented U.S. highway (490k mi), rail (169k mi), and waterway (79.2k mi) graphs totaling 735,200+ miles during a five-month NSF INTERN fellowship at USACE ERDC with Oak Ridge National Laboratory researchers.</p>
+              <ul>
+                <li>Wrote automated Python and ArcGIS Pro topology QA/QC scripts across 23,000+ waterway links and 94,000+ rail links.</li>
+                <li>Ran Dijkstra shortest-path routing and built an interactive link-failure scenario dashboard for federal leadership.</li>
+              </ul>
+              <div class="stat-note"><strong>Proved 80% of U.S. freight tonnage</strong> moves on 20% of system miles (80% of agricultural tonnage on 2% of waterway miles); named Intern of the Year.</div>
+              <div class="case-foot">
+                <div class="stack-tags"><span>ArcGIS Pro</span><span>Dijkstra</span><span>QA/QC</span><span>Dashboards</span></div>
+              </div>
+            </div>
+          </article>
+
+          <article class="case-card" data-category="vision">
+            <div class="case-body">
+              <div class="meta-row">
+                <span class="pill pill-teal">Peer-Reviewed &middot; TRR 2025</span>
+                <span class="pill pill-neutral">Track 5 Benchmark</span>
+              </div>
+              <h3>Real-Time Traffic-Camera Detection &amp; Safety Vision</h3>
+              <p>Built a 96%-accurate real-time traffic-camera barge detection prototype fused with 1-minute AIS trajectories to automate ground-truth labeling (<em>TRR</em>, 2025), and first-authored a 5-model YOLOv5 ensemble for 7 motorcycle helmet-violation classes across 100 night, foggy, and daytime traffic videos.</p>
+              <div class="stat-note"><strong>96% camera accuracy</strong> (0.932 F1 presence / 0.886 F1 count downstream) and 0.5267 mAP (11th on public leaderboard) after CVAT label auditing.</div>
+              <div class="case-foot">
+                <div class="stack-tags"><span>YOLOv5</span><span>OpenCV</span><span>Safety Vision</span></div>
+                <div class="link-group">
+                  <a class="text-link" href="https://doi.org/10.1177/03611981241263574" target="_blank" rel="noopener">TRR DOI <svg class="ico" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4.5 11.5L11.5 4.5M11.5 4.5H6M11.5 4.5V10" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+                  <a class="text-link" href="https://doi.org/10.48550/arXiv.2304.09246" target="_blank" rel="noopener">Track 5 <svg class="ico" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4.5 11.5L11.5 4.5M11.5 4.5H6M11.5 4.5V10" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="case-card" data-category="forecasting geospatial">
+            <div class="case-body">
+              <div class="meta-row">
+                <span class="pill pill-neutral">Active Collaboration &middot; USACE ERDC</span>
+                <span class="year-tag">Nov 2026 - Present</span>
+              </div>
+              <h3>Live Outage Queue &amp; Roadway Safety Bias Calibration</h3>
+              <p>Collaborating with Dr. Marin Kress (USACE ERDC) and Dr. Sarah Hernandez to model vessel queue buildup, arrival-delay distributions, and economic losses from the November 2026 MV Ron Hunter channel closure near River Mile 600 using live AIS trajectories and Rosedale river-gauge records.</p>
+              <div class="stat-note"><strong>Paired with roadway safety calibration</strong> research correcting reporting bias in crash-reported seat belt records (TRB 2027 manuscript under review).</div>
+              <div class="case-foot">
+                <div class="stack-tags"><span>Queue Modeling</span><span>AIS Telemetry</span><span>Calibration</span></div>
+              </div>
             </div>
           </article>
         </div>
@@ -239,24 +264,21 @@
     </section>
   </main>
   <footer class="site-footer">
-    <div class="container footer-grid">
-      <div class="footer-brand">
-        <p class="footer-eyebrow">Geoffery Eyram Agorku</p>
-        <h2>Applied Machine Learning, Computer Vision &amp; Geospatial AI</h2>
-        <p>Ph.D. Candidate at the University of Arkansas (expected May 2027). Building validated perception, forecasting, and spatial decision systems for real-world mobility and infrastructure.</p>
+    <div class="container footer-inner">
+      <div class="footer-left">
+        <strong>Geoffery Eyram Agorku</strong>
+        <p>Ph.D. Candidate, University of Arkansas (Expected May 2027) &middot; Fayetteville, AR &middot; Open to U.S. relocation</p>
       </div>
-      <div class="footer-meta">
-        <p class="footer-label">Links &amp; Profiles</p>
+      <div class="footer-right">
         <div class="footer-links">
           <a href="mailto:gagorku@uark.edu">Email</a>
           <a href="https://www.linkedin.com/in/geoffery-agorku-247503151/" target="_blank" rel="noopener">LinkedIn</a>
           <a href="https://github.com/Geoffery-Agorku" target="_blank" rel="noopener">GitHub</a>
-          <a href="https://scholar.google.com/citations?user=anp9YWgAAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a>
+          <a href="https://scholar.google.com/citations?user=anp9YWgAAAAJ&amp;hl=en" target="_blank" rel="noopener">Scholar</a>
           <a href="https://orcid.org/0009-0000-7716-0334" target="_blank" rel="noopener">ORCID</a>
-          <a href="assets/documents/Geoffery_Eyram_Agorku_CV.pdf" target="_blank" rel="noopener">CV (PDF)</a>
+          <a href="assets/documents/Geoffery_Eyram_Agorku_CV.pdf" target="_blank" rel="noopener">CV</a>
         </div>
-        <p class="footer-note">Fayetteville, AR | Open to relocation for full-time roles starting May 2027.</p>
-        <p class="footer-copy">&copy; 2026 Geoffery Eyram Agorku.</p>
+        <span class="footer-copy">&copy; 2026 Geoffery Eyram Agorku</span>
       </div>
     </div>
   </footer>
